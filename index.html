@@ -1,0 +1,269 @@
+<!-- ========================= style.css ========================= -->
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #fafaf9;
+  color: #1c1917;
+}
+
+.serif {
+  font-family: 'Playfair Display', serif;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,.9);
+  backdrop-filter: blur(10px);
+  padding: 15px 40px;
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #e7e5e4;
+}
+
+nav a {
+  text-decoration: none;
+  color: #44403c;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #ea580c;
+}
+
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+}
+
+.hero-content {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 40px rgba(0,0,0,.2);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card .content {
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #78716c;
+}
+
+<!-- ========================= index.html ========================= -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chợ Măng Thít</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+  <a href="index.html">Trang chủ</a>
+  <a href="about.html">Giới thiệu</a>
+  <a href="market.html">Chợ quê</a>
+  <a href="food.html">Ẩm thực</a>
+  <a href="map.html">Bản đồ</a>
+</nav>
+
+<header class="hero" style="background-image:url('https://images.unsplash.com/photo-1599708153386-62e24068352b')">
+  <div class="hero-content">
+    <h1 class="serif" style="font-size:64px">Chợ Măng Thít</h1>
+    <p>Văn hóa – đời sống miền Tây sông nước</p>
+  </div>
+</header>
+
+<footer>© 2026 – Chợ Măng Thít</footer>
+</body>
+</html>
+
+<!-- ========================= about.html ========================= -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giới thiệu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+  <a href="index.html">Trang chủ</a>
+  <a href="market.html">Chợ quê</a>
+  <a href="food.html">Ẩm thực</a>
+</nav>
+
+<section>
+  <h2 class="serif">Giới thiệu Chợ Măng Thít</h2>
+  <p>
+    Chợ Măng Thít gắn liền với sông nước, ghe xuồng và
+    sinh hoạt buôn bán truyền thống của người dân miền Tây.
+  </p>
+  <br>
+  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+</section>
+
+<footer>© 2026 – Chợ Măng Thít</footer>
+</body>
+</html>
+
+<!-- ========================= market.html ========================= -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chợ quê</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+  <a href="index.html">Trang chủ</a>
+  <a href="about.html">Giới thiệu</a>
+  <a href="food.html">Ẩm thực</a>
+</nav>
+
+<section>
+  <h2 class="serif">Sinh hoạt chợ quê</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600320254374-ce2d293c324e">
+      <div class="content">
+        <b>Buôn bán ghe xuồng</b>
+        <p>Giao thương trên sông</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617191518100-cc8f6c9ed42c">
+      <div class="content">
+        <b>Chợ sáng</b>
+        <p>Nhộn nhịp từ tinh mơ</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 – Chợ Măng Thít</footer>
+</body>
+</html>
+
+<!-- ========================= food.html ========================= -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Ẩm thực</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+  <a href="index.html">Trang chủ</a>
+  <a href="market.html">Chợ quê</a>
+</nav>
+
+<section>
+  <h2 class="serif">Ẩm thực miền Tây</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8">
+      <div class="content">
+        <b>Bún mắm</b>
+        <p>Đậm đà Nam Bộ</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053177-3c55b7ff82d2">
+      <div class="content">
+        <b>Bánh dân gian</b>
+        <p>Hương vị truyền thống</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 – Chợ Măng Thít</footer>
+</body>
+</html>
+
+<!-- ========================= map.html ========================= -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bản đồ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+  <a href="index.html">Trang chủ</a>
+</nav>
+
+<section style="text-align:center">
+  <h2 class="serif">Vị trí Chợ Măng Thít</h2>
+  <br>
+  <iframe
+    src="https://www.google.com/maps?q=Chợ%20Măng%20Thít&output=embed"
+    width="90%" height="400" style="border-radius:20px;border:0">
+  </iframe>
+</section>
+
+<footer>© 2026 – Chợ Măng Thít</footer>
+</body>
+</html>
